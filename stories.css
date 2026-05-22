@@ -1,0 +1,30 @@
+.stories-form {
+  margin-block: 90px;
+}
+
+.stories-label {
+  margin-inline: 517px;
+}
+
+.stories-input {
+  margin-inline: 479px;
+  padding-inline: 20px;
+  padding-block: 5px;
+  border-radius: 5px;
+}
+
+.stories-btn {
+  margin-inline: 535px;
+  margin-top: 20px;
+  padding-inline: 20px;
+  padding-block: 5px;
+  border-radius: 5px;
+}
+
+.stories-input:valid {
+    border-color: #008000;
+}
+
+.stories-input:invalid {
+    border-color: #ff0000;
+}
